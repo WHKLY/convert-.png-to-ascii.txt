@@ -24,7 +24,7 @@ Before run the script, I recommend you to put the python script and the logo pic
 Then change to the directory and run the script:
 
 ```bash
-cd C:\Users\%%YOURUSERNAME\.config\fastfetch\
+cd C:\Users\%YOURUSERNAME%\.config\fastfetch\
 ```
 ```bash
 python png_to_fastfetch_ascii.py logo.png \
